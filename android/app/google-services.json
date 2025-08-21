@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "136352311712",
+    "project_id": "fir-onlineclass-9c170",
+    "storage_bucket": "fir-onlineclass-9c170.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136352311712:android:49c84254d636bb13881cc5",
+        "android_client_info": {
+          "package_name": "com.example.firebase_online_class"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFgXDSRXHPMYn333OWmz8Mm463MQyZY4c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
